@@ -1,0 +1,194 @@
+**start of html.index**
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Personal Portfolio</title>
+        <link
+      rel="stylesheet"
+      href="https://use.fontawesome.com/releases/v5.8.2/css/all.css"
+    />
+
+    <link 
+    rel="stylesheet" 
+    href="styles.css">
+  </head>
+
+  <body>
+    <div id="welcome-section">
+      <h1 class="welcome">My Portfolio</h1>
+      <h2>by Ripper Keth<h2>
+      <h3>made with <span class="code-camp">freeCodeCamp</span></h3>
+      <p>Check out my projects</p>
+    </div>
+
+    <div id="project-section">
+      <div class="project-tile project-two">Project Two
+        <a class="project-link" href="https://github.com/ripperketh/Color-boxes-lab.txt/blob/main/Color-boxes-lab.txt">Link to project</a>
+      </div>
+      <div class="project-tile project-one">Project One
+        <a class="project-link" href="https://github.com/ripperketh/checkout-page-lab">Link to project</a>
+      </div>
+    </div>
+
+    <div id="navbar">
+      <nav>
+        <ul>
+          <li><a
+          href="#welcome-section">About</a></li>
+          <li><a 
+          href="#project-section">Projects</a></li>
+          <li><a 
+          href="#contact-icons">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div id="contact-icons" class="contact-info">
+      <a 
+      href="https://github.com/ripperketh"
+      id="profile-link"
+      target="_blank">
+        <i class="fa-brands fa-github"">GitHub</i>
+      </a>
+      <a 
+      href="https://freecodecamp.org/ripperketh"
+      id="profile-link"
+      target="_blank">
+        <i class="fab">freeCodeCamp</i>
+      </a>
+    </div>
+
+  </body>
+
+</html>
+
+**end of html.index**
+
+**start of styles.css**
+
+* ,
+*::before,
+*::after {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: rgba(60, 60, 80, .7);
+  color: hsl(40, 50%, 90%);
+  font-size: 85%;
+  width: 100vw;
+}
+
+#welcome-section {
+  margin-top: 60px;
+  width: 100vw;
+  height: 100vh;
+  text-align: center;
+}
+
+.welcome {
+ font-size: 5rem;
+ font-family: "Times New Roman" , serif;
+}
+
+h2, h3 {
+  font-family: Georgia;
+  padding: 1%;
+}
+
+h3 {
+  margin-bottom: 3%
+}
+
+p {
+  font-size: 1.1rem;
+}
+
+a {
+  text-decoration: none;
+  color: hsl(40, 50%, 90%);
+}
+
+#navbar {
+  position: absolute;
+  top: 0;
+  font-size: 1.8rem;
+  background-color: rgba(60, 60, 80, .8) ;
+  width: 100vw;
+  text-align: right;
+}
+
+#navbar li {
+  display: inline;
+  margin-right: 15px;
+  font-size: 1.6rem;
+}
+
+#navbar li:hover {
+  display: inline-block;
+  transform: scale(1.1);
+}
+
+.code-camp:hover {
+  background-color: rgba(60, 60, 80, .8);
+  padding: 1%;
+}
+
+#project-section {
+  width: 75vw;
+  height: 75vh;
+  margin: 0 auto;
+  text-align: center;
+  display: grid;
+  grid-template-areas: 
+    'tile1'
+    'tile2';
+}
+
+.project-tile {
+  border: 2px solid black;
+}
+
+.project-one {
+  grid-area: tile1;
+}
+
+.project-two {
+  grid-area: tile2;
+  margin-top: 10px
+}
+
+.project-link {
+  display: flex;
+  justify-content: center;
+}
+
+.project-link:hover {
+  background-color: rgba(60, 60, 80, .8);
+}
+
+.project-link:active {
+  transform: rotate(180deg);
+}
+
+#contact-icons {
+  font-size: 1.6rem;
+  text-align: center;
+}
+
+.contact-info {
+  margin: 30px auto;
+}
+
+@media only screen and (max-width: 720px) {
+  #navbar {
+    position: fixed;
+    top: 0;
+  }
+}
+
+**end of styles.css**
